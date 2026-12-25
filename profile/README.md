@@ -1,27 +1,119 @@
-# Layent Architecture
+<p align="center">
+  <a href="https://layent-architecture.clickaround8.workers.dev/en"><img src="assets/banner.png" alt="LAYENT — AI agents for architectural design" width="100%"></a>
+</p>
 
-건축 설계를 돕는 AI 에이전트를 만듭니다.
+<h3 align="center">From a parcel number to floor plans, facades and a proposal deck.</h3>
 
-We build AI agents for architectural design.
+<p align="center">
+  <a href="https://layent-architecture.clickaround8.workers.dev/en"><img src="https://img.shields.io/badge/Website-1c1b19?style=for-the-badge" alt="Website"></a>
+  <a href="https://layent-architecture.clickaround8.workers.dev/en/works"><img src="https://img.shields.io/badge/Tech_blog-7048a8?style=for-the-badge" alt="Tech blog"></a>
+  <a href="mailto:layentlabs@gmail.com"><img src="https://img.shields.io/badge/Contact-3f78b5?style=for-the-badge" alt="Contact"></a>
+</p>
 
-[홈페이지](https://layent-architecture.clickaround8.workers.dev) · [Website](https://layent-architecture.clickaround8.workers.dev/en) · [기술 블로그](https://layent-architecture.clickaround8.workers.dev/works) · [Tech blog](https://layent-architecture.clickaround8.workers.dev/en/works) · layentlabs@gmail.com
+<p align="center"><b>English</b> · <a href="README.ko.md">한국어</a></p>
 
-![Law Agent의 시스템 구성](law.png)
+<br>
 
-## 에이전트 / Agents
+Layent builds a team of AI agents for the early stages of building design. Each agent owns one job, such as reading the site, checking building code, laying out parking or drawing floor plans, and hands its result to the next.
 
-| Agent | 한국어 | English |
+**AI proposes. Programs measure and check.** Dimensions, areas and code limits are calculated by programs. Anything that could not be confirmed is marked as unconfirmed.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/scene.gif" alt="Scene Agent" width="100%"></td>
+<td width="50%"><img src="assets/elevation.gif" alt="Elevation Agent" width="100%"></td>
+</tr>
+</table>
+
+## Agents
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/reading-land"><img src="assets/site.gif" alt="Site Context Agent" width="100%"></a>
+<b>Site Context Agent</b><br>
+<sub>Takes a parcel number and gathers the boundary, roads, terrain and zoning.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/law-as-graph"><img src="assets/law.gif" alt="Law Agent" width="100%"></a>
+<b>Law Agent</b><br>
+<sub>Finds the rules that apply to a site, calculates coverage, floor area ratio and storeys, and cites the articles.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/parking-first"><img src="assets/masterplan.gif" alt="Master Plan Agent" width="100%"></a>
+<b>Master Plan Agent</b><br>
+<sub>Places the building, vehicle access, surface and basement parking, and the ramp together.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/not-an-image"><img src="assets/mass.gif" alt="Mass Agent" width="100%"></a>
+<b>Mass Agent</b><br>
+<sub>Creates several building volumes for a site and compares them.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/floor-plans"><img src="assets/plan.gif" alt="Plan Agent" width="100%"></a>
+<b>Plan Agent</b><br>
+<sub>Takes a building mass and draws plans with cores, corridors and workspaces for each floor.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/unit-partition"><img src="assets/kmass.gif" alt="KMass Agent" width="100%"></a>
+<b>KMass Agent</b><br>
+<sub>Divides one floor plate into dwelling units of the requested sizes.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/one-column"><img src="assets/structure.gif" alt="Structure Agent" width="100%"></a>
+<b>Structure Agent</b><br>
+<sub>Lays out columns and beams from an architect&#x27;s request, then finds and fixes conflicts with driving aisles.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/one-mass-seven-faces"><img src="assets/elevation-still.jpg" alt="Elevation Agent" width="100%"></a>
+<b>Elevation Agent</b><br>
+<sub>Creates facades with different windows, louvres and materials without changing the building form.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/one-scene"><img src="assets/scene-still.jpg" alt="Scene Agent" width="100%"></a>
+<b>Scene Agent</b><br>
+<sub>Builds one 3D model of the design and every building and road within 300 m of the site.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/proposal-deck"><img src="assets/deck.gif" alt="Pascal Agent" width="100%"></a>
+<b>Pascal Agent</b><br>
+<sub>Collects design results into a PPTX proposal that can be edited directly.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://layent-architecture.clickaround8.workers.dev/en/works/agents-that-stop"><img src="assets/orchestrator.gif" alt="Orchestrator Agent" width="100%"></a>
+<b>Orchestrator Agent</b><br>
+<sub>Takes a user request, calls the agents it needs in order, checks their results and passes them on.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<br><br><a href="https://layent-architecture.clickaround8.workers.dev/en/works"><b>Read all 11 articles →</b></a>
+</td>
+</tr>
+</table>
+
+## Results
+
+| | Measured result | Article |
 | --- | --- | --- |
-| **Site Context Agent** | [필지 번호 하나로 대지 정보를 모으는 방법](https://layent-architecture.clickaround8.workers.dev/works/reading-land) | [Site information from one parcel number](https://layent-architecture.clickaround8.workers.dev/en/works/reading-land) |
-| **Law Agent** | [조문 38,129개를 연결해 법규를 검토하는 방법](https://layent-architecture.clickaround8.workers.dev/works/law-as-graph) | [Reviewing building code with 38,129 linked provisions](https://layent-architecture.clickaround8.workers.dev/en/works/law-as-graph) |
-| **Master Plan Agent** | [주차 50대 배치안 7개를 비교한 과정](https://layent-architecture.clickaround8.workers.dev/works/parking-first) | [Comparing seven layouts with 50 parking spaces](https://layent-architecture.clickaround8.workers.dev/en/works/parking-first) |
-| **Mass Agent** | [치수가 있는 건물 매스를 만드는 방법](https://layent-architecture.clickaround8.workers.dev/works/not-an-image) | [Building massing with real dimensions](https://layent-architecture.clickaround8.workers.dev/en/works/not-an-image) |
-| **Plan Agent** | [건물 매스에서 층별 평면을 만드는 방법](https://layent-architecture.clickaround8.workers.dev/works/floor-plans) | [From a building mass to floor plans](https://layent-architecture.clickaround8.workers.dev/en/works/floor-plans) |
-| **KMass Agent** | [아파트 한 층을 세대로 나누는 방법](https://layent-architecture.clickaround8.workers.dev/works/unit-partition) | [Dividing an apartment floor into units](https://layent-architecture.clickaround8.workers.dev/en/works/unit-partition) |
-| **Structure Agent** | [기둥 62개를 34개로 줄인 과정](https://layent-architecture.clickaround8.workers.dev/works/one-column) | [Reducing 62 columns to 34](https://layent-architecture.clickaround8.workers.dev/en/works/one-column) |
-| **Elevation Agent** | [건물 형태는 그대로 두고 입면만 바꾸는 방법](https://layent-architecture.clickaround8.workers.dev/works/one-mass-seven-faces) | [Changing the facade without changing the building](https://layent-architecture.clickaround8.workers.dev/en/works/one-mass-seven-faces) |
-| **Scene Agent** | [하나의 3D 모델로 모든 조감도를 만드는 방법](https://layent-architecture.clickaround8.workers.dev/works/one-scene) | [Every aerial view from one 3D model](https://layent-architecture.clickaround8.workers.dev/en/works/one-scene) |
-| **Pascal Agent** | [설계 결과로 수정 가능한 제안서를 만드는 방법](https://layent-architecture.clickaround8.workers.dev/works/proposal-deck) | [Turning design results into an editable proposal](https://layent-architecture.clickaround8.workers.dev/en/works/proposal-deck) |
-| **Orchestrator Agent** | [여러 설계 에이전트를 연결하는 방법](https://layent-architecture.clickaround8.workers.dev/works/agents-that-stop) | [Connecting several design agents](https://layent-architecture.clickaround8.workers.dev/en/works/agents-that-stop) |
+| **Law** | 74 laws linked as a graph of **38,129 provisions** | [Read](https://layent-architecture.clickaround8.workers.dev/en/works/law-as-graph) |
+| **Plan** | Buildings passing every check: **6 → 9 of 10**. Total run time: **234 → 109 min** | [Read](https://layent-architecture.clickaround8.workers.dev/en/works/floor-plans) |
+| **Structure** | **62 → 34 columns** after an architect's request to clear the driving aisles | [Read](https://layent-architecture.clickaround8.workers.dev/en/works/one-column) |
+| **Master Plan** | **7 layouts** compared, each with 50 parking spaces | [Read](https://layent-architecture.clickaround8.workers.dev/en/works/parking-first) |
+| **Pascal** | A **37-slide** editable PPTX generated from design data | [Read](https://layent-architecture.clickaround8.workers.dev/en/works/proposal-deck) |
 
-![Mass Agent가 만든 매스 사례](mass.png)
+The Plan figures come from three runs on the same ten buildings. Some checks became warnings between runs, which also helped the count. Every article also lists what failed and what is still untested.
+
+## How the agents work together
+
+<p align="center"><img src="assets/system.png" alt="System architecture: inputs, orchestrator, planning agents, design agents, review and output" width="100%"></p>
+
+The Orchestrator sends work to each agent, checks the answer and stores it with its version. When a check fails, the work goes back to the agent responsible. A person makes the final choice.
+
+## Contact
+
+The agents are in development and their source code is private. For a demo or a collaboration, write to **[layentlabs@gmail.com](mailto:layentlabs@gmail.com)**.
